@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.0.27
+
+- Rádios de outros países: Estados Unidos e mais 20, com as mais conhecidas primeiro e escolha por estilo (rock, pop, country, jazz e outros).
+- A busca agora também procura rádios no mundo todo, inclusive na escolha da rádio do despertador.
+- No Android Auto, os países ficam em Explorar, Outros países.
+- Transmissão: o volume agora anda de 1 em 1. Segurar o botão repete, há uma barra com a porcentagem e os botões de volume do celular também controlam o aparelho com o app aberto.
+
+**English**
+
+- Stations from other countries: the United States and 20 more, with the best known first and a choice of style (rock, pop, country, jazz and others).
+- Search now also looks for stations worldwide, including when picking the alarm clock station.
+- On Android Auto, countries are under Browse, Other countries.
+- Casting: volume now moves 1 step at a time. Holding the button repeats, there is a slider with the percentage, and the phone's volume keys also control the device while the app is open.
+
 ## 1.0.25
 
 - Novo Despertador: crie alarmes no Rádio Amp e escolha a rádio de cada um. Fica no reloginho do topo e no menu Opções.

@@ -1,14 +1,13 @@
 {
-  "codigo": 25,
-  "nome": "1.0.25",
-  "arquivo": "radio-amp-1.0.25.apk",
-  "sha256": "7a14abca3efd5cf5e13abb79fc6e0dda49be9991d585bb5edb2128de36ecc4e4",
-  "tamanho": 7047597,
+  "codigo": 27,
+  "nome": "1.0.27",
+  "arquivo": "radio-amp-1.0.27.apk",
+  "sha256": "aac021b5fed7fc81fa9bd4c8cdcba81c5d51ebb81605193475fd626fd7dcd1b0",
+  "tamanho": 7089041,
   "novidades": [
-    "Novo Despertador: crie alarmes no Rádio Amp e escolha a rádio de cada um. Fica no reloginho do topo e no menu Opções.",
-    "Cada alarme tem dias da semana, nome, volume subindo aos poucos, vibração, soneca e tempo para parar sozinho.",
-    "Toca no volume de alarme do celular, com o app fechado, no silencioso e com a tela bloqueada, onde aparecem os botões Soneca e Parar.",
-    "Se a rádio não abrir em 12 segundos, entra o som de alarme do celular e o app continua tentando a rádio.",
-    "O backup também guarda os alarmes."
+    "Rádios de outros países: Estados Unidos e mais 20, com as mais conhecidas primeiro e escolha por estilo (rock, pop, country, jazz e outros).",
+    "A busca agora também procura rádios no mundo todo, inclusive na escolha da rádio do despertador.",
+    "No Android Auto, os países ficam em Explorar, Outros países.",
+    "Transmissão: o volume agora anda de 1 em 1. Segurar o botão repete, há uma barra com a porcentagem e os botões de volume do celular também controlam o aparelho com o app aberto."
   ]
 }
