@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.0.20
+
+- Todos os menus com o visual do Opções: cabeçalho com ícone, explicação e botão de fechar.
+- Correção: a música compartilhada pelo Shazam não era lida. Agora o app entende a frase, o título com artista ou só o link, e busca nome, álbum e capa quando precisa.
+- A música encontrada aparece em um cartão, no player e em Músicas tocadas.
+
+**English**
+
+- All menus now share the look of the Options menu: header with icon, short description and close button.
+- Fix: songs shared from Shazam were not being read. The app now understands the sentence, the title with artist or just the link, and looks up name, album and cover when needed.
+- The song found is shown on a card, in the player and in the played songs list.
+
 ## 1.0.19
 
 - Música achada no Shazam entra no Rádio Amp: no Shazam, toque em Compartilhar e escolha Rádio Amp. Ela aparece na tela e em Músicas tocadas.
