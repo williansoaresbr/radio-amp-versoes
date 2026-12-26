@@ -1,11 +1,29 @@
 # Rádio Amp
 
-Player pessoal de rádios online para Android e Android Auto.
+[Português](#português) · [English](#english)
 
-Versão atual: **1.0.16**. [Baixar o instalador](radio-amp-1.0.16.apk)
+## Português
+
+Player pessoal de rádios online para Android e Android Auto, sem anúncios próprios.
+
+**Versão atual: 1.0.17** · [Baixar o instalador](radio-amp-1.0.17.apk) · [Histórico](CHANGELOG.md)
+
+Precisa de Android 8 ou mais novo. Depois de instalado, o app avisa quando houver versão nova.
 
 ### O que mudou
-- Menu Opções redesenhado, com ícones, explicações e a versão instalada.
-- Chave para ligar ou desligar a sua lista "Para você" no Android Auto.
-- Atualização pelo próprio app: ele avisa quando há versão nova, mostra o que mudou, baixa e instala.
-- O app só aceita a versão nova se o arquivo estiver íntegro e assinado com a mesma chave.
+
+- Botão "Reconhecer com o Shazam" em Que música é essa?. É grátis e serve de reserva quando o AudD não reconhece ou o limite acaba.
+- O repositório público passa a ter textos em português e inglês.
+
+## English
+
+A personal online radio player for Android and Android Auto, with no ads of its own. The app is in Brazilian Portuguese and focuses on Brazilian stations.
+
+**Current version: 1.0.17** · [Download the installer](radio-amp-1.0.17.apk) · [Release history](CHANGELOG.md)
+
+Requires Android 8 or later. Once installed, the app tells you when a new version is available.
+
+### What changed
+
+- New "Reconhecer com o Shazam" (Identify with Shazam) button in the song recognition screen. It is free and works as a backup when AudD finds no match or its limit runs out.
+- The public repository now has text in Portuguese and English.
