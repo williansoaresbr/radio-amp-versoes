@@ -1,5 +1,21 @@
 # Histórico de versões / Release history
 
+## 1.0.25
+
+- Novo Despertador: crie alarmes no Rádio Amp e escolha a rádio de cada um. Fica no reloginho do topo e no menu Opções.
+- Cada alarme tem dias da semana, nome, volume subindo aos poucos, vibração, soneca e tempo para parar sozinho.
+- Toca no volume de alarme do celular, com o app fechado, no silencioso e com a tela bloqueada, onde aparecem os botões Soneca e Parar.
+- Se a rádio não abrir em 12 segundos, entra o som de alarme do celular e o app continua tentando a rádio.
+- O backup também guarda os alarmes.
+
+**English**
+
+- New Alarm clock: create alarms in Rádio Amp and pick the station for each one. Find it in the clock icon at the top and in the Options menu.
+- Each alarm has weekdays, a name, gradual volume, vibration, snooze and an automatic stop time.
+- It plays at the phone's alarm volume, with the app closed, in silent mode and with the screen locked, showing Snooze and Stop buttons.
+- If the station does not open within 12 seconds, the phone's alarm sound plays and the app keeps trying the station.
+- Backups also include the alarms.
+
 ## 1.0.24
 
 - Fechar o app na tela de apps recentes, arrastando ou em "Fechar tudo", agora encerra o som e a notificação. Só continua se o celular estiver no Android Auto ou se a rádio estiver em uma TV.

@@ -1,13 +1,14 @@
 {
-  "codigo": 24,
-  "nome": "1.0.24",
-  "arquivo": "radio-amp-1.0.24.apk",
-  "sha256": "4e0db127e779d9a7c94091e6149900a10c21beb2580aa33c724cb6cd4417342d",
-  "tamanho": 4988200,
+  "codigo": 25,
+  "nome": "1.0.25",
+  "arquivo": "radio-amp-1.0.25.apk",
+  "sha256": "7a14abca3efd5cf5e13abb79fc6e0dda49be9991d585bb5edb2128de36ecc4e4",
+  "tamanho": 7047597,
   "novidades": [
-    "Fechar o app na tela de apps recentes, arrastando ou em \"Fechar tudo\", agora encerra o som e a notificação. Só continua se o celular estiver no Android Auto ou se a rádio estiver em uma TV.",
-    "Botão de transmitir no mini player.",
-    "Menu de transmissão novo: mostra onde está tocando, a rádio e a lista de aparelhos.",
-    "Nos três pontinhos de cada aparelho dá para escolher Automático, Google Cast ou Smart View."
+    "Novo Despertador: crie alarmes no Rádio Amp e escolha a rádio de cada um. Fica no reloginho do topo e no menu Opções.",
+    "Cada alarme tem dias da semana, nome, volume subindo aos poucos, vibração, soneca e tempo para parar sozinho.",
+    "Toca no volume de alarme do celular, com o app fechado, no silencioso e com a tela bloqueada, onde aparecem os botões Soneca e Parar.",
+    "Se a rádio não abrir em 12 segundos, entra o som de alarme do celular e o app continua tentando a rádio.",
+    "O backup também guarda os alarmes."
   ]
 }
