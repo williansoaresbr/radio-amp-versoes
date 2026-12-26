@@ -1,5 +1,21 @@
 # Histórico de versões / Release history
 
+## 1.0.22
+
+- Abertura animada com a marca e ondas sonoras. Dura menos de 2 segundos, um toque pula e dá para desligar.
+- Aparência: 7 cores para o aplicativo e fundo preto, que gasta menos bateria em tela OLED.
+- Backup e restauração: salva rádios, favoritas, músicas tocadas e ajustes em um arquivo, no celular ou no Google Drive.
+- Equalizador também no menu Opções.
+- Sobre o Rádio Amp: versão, novidades e créditos.
+
+**English**
+
+- Animated opening screen with the brand and sound waves. It lasts under 2 seconds, a tap skips it and it can be turned off.
+- Appearance: 7 app colors and a black background, which uses less battery on OLED screens.
+- Backup and restore: saves stations, favorites, played songs and settings to a file, on the phone or in Google Drive.
+- Equalizer is now also in the Options menu.
+- About Rádio Amp: version, what's new and credits.
+
 ## 1.0.21
 
 - Correção: depois de usar outro app de áudio, como o YouTube, o Rádio Amp podia mostrar "tocando" no carro sem sair som. Agora o play do carro abre o som de novo.

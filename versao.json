@@ -1,15 +1,14 @@
 {
-  "codigo": 21,
-  "nome": "1.0.21",
-  "arquivo": "radio-amp-1.0.21.apk",
-  "sha256": "0b10757771e60055d59710d83af5e8c81a39c8fb1bde372c0d91dd09b79c2c5c",
-  "tamanho": 4977428,
+  "codigo": 22,
+  "nome": "1.0.22",
+  "arquivo": "radio-amp-1.0.22.apk",
+  "sha256": "5d79632f5fb664474b6fb38db445fa778962d6e13ad10cab426c89d3e01a0dec",
+  "tamanho": 4984728,
   "novidades": [
-    "Correção: depois de usar outro app de áudio, como o YouTube, o Rádio Amp podia mostrar \"tocando\" no carro sem sair som. Agora o play do carro abre o som de novo.",
-    "Correção: se você estava ouvindo a gravação (voltar 30 segundos ou sem sinal) e outro app tomava a vez, o play do carro era ignorado.",
-    "Correção: depois de uma ligação, o som volta sozinho em vez de voltar mudo, se ela durar menos de 10 minutos.",
-    "Se o som travar por alguns segundos, o app abre tudo de novo sozinho.",
-    "Parado, o app solta a saída de som do celular.",
-    "Novo \"Diário do som\", em Opções, \"Para você\" no Android Auto: mostra o que houve se faltar som."
+    "Abertura animada com a marca e ondas sonoras. Dura menos de 2 segundos, um toque pula e dá para desligar.",
+    "Aparência: 7 cores para o aplicativo e fundo preto, que gasta menos bateria em tela OLED.",
+    "Backup e restauração: salva rádios, favoritas, músicas tocadas e ajustes em um arquivo, no celular ou no Google Drive.",
+    "Equalizador também no menu Opções.",
+    "Sobre o Rádio Amp: versão, novidades e créditos."
   ]
 }
