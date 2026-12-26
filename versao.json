@@ -1,13 +1,13 @@
 {
-  "codigo": 27,
-  "nome": "1.0.27",
-  "arquivo": "radio-amp-1.0.27.apk",
-  "sha256": "aac021b5fed7fc81fa9bd4c8cdcba81c5d51ebb81605193475fd626fd7dcd1b0",
-  "tamanho": 7089041,
+  "codigo": 28,
+  "nome": "1.0.28",
+  "arquivo": "radio-amp-1.0.28.apk",
+  "sha256": "9cfb7c41db40f874e51cea579a04dddb2b828ed5381e343ce1b3d5efdb9a17df",
+  "tamanho": 7090201,
   "novidades": [
-    "Rádios de outros países: Estados Unidos e mais 20, com as mais conhecidas primeiro e escolha por estilo (rock, pop, country, jazz e outros).",
-    "A busca agora também procura rádios no mundo todo, inclusive na escolha da rádio do despertador.",
-    "No Android Auto, os países ficam em Explorar, Outros países.",
-    "Transmissão: o volume agora anda de 1 em 1. Segurar o botão repete, há uma barra com a porcentagem e os botões de volume do celular também controlam o aparelho com o app aberto."
+    "Modo Serra: botões para aumentar ou diminuir o tempo guardado, de 10 minutos a 1 hora.",
+    "Modo Serra: escolha quando gravar: sempre, só no carro (Android Auto), só carregando ou desligado.",
+    "Em \"só no carro\" e \"só carregando\", fora dessas horas o app guarda 5 minutos, para os botões de voltar continuarem funcionando.",
+    "Ao sair do carro ou do carregador, a gravação longa é mantida por mais 3 minutos."
   ]
 }
