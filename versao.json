@@ -1,11 +1,11 @@
 {
-  "codigo": 17,
-  "nome": "1.0.17",
-  "arquivo": "radio-amp-1.0.17.apk",
-  "sha256": "7e1ecae6d5b7575eea2101f8b66bef38b5854bb16204d1c793606f81829a5aad",
-  "tamanho": 4967248,
+  "codigo": 18,
+  "nome": "1.0.18",
+  "arquivo": "radio-amp-1.0.18.apk",
+  "sha256": "06cb599be96e192bb580f740178064771f00f0b87de31dace39b3fc8e983b513",
+  "tamanho": 4967268,
   "novidades": [
-    "Botão \"Reconhecer com o Shazam\" em Que música é essa?. É grátis e serve de reserva quando o AudD não reconhece ou o limite acaba.",
-    "O repositório público passa a ter textos em português e inglês."
+    "O app verifica se há versão nova toda vez que é aberto. Antes esperava até 6 horas entre uma verificação e outra.",
+    "Se você tocar em \"Depois\", o aviso volta no dia seguinte. A bolinha vermelha no menu fica até atualizar."
   ]
 }
