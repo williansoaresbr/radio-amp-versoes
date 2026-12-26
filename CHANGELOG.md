@@ -1,5 +1,19 @@
 # Histórico de versões / Release history
 
+## 1.0.24
+
+- Fechar o app na tela de apps recentes, arrastando ou em "Fechar tudo", agora encerra o som e a notificação. Só continua se o celular estiver no Android Auto ou se a rádio estiver em uma TV.
+- Botão de transmitir no mini player.
+- Menu de transmissão novo: mostra onde está tocando, a rádio e a lista de aparelhos.
+- Nos três pontinhos de cada aparelho dá para escolher Automático, Google Cast ou Smart View.
+
+**English**
+
+- Closing the app from the recent apps screen, by swiping or with "Close all", now stops the sound and removes the notification. It only keeps running if the phone is on Android Auto or the station is playing on a TV.
+- Cast button in the mini player.
+- New casting menu: shows where it is playing, the station and the list of devices.
+- The three dots on each device let you choose Automatic, Google Cast or Smart View.
+
 ## 1.0.22
 
 - Abertura animada com a marca e ondas sonoras. Dura menos de 2 segundos, um toque pula e dá para desligar.

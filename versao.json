@@ -1,14 +1,13 @@
 {
-  "codigo": 22,
-  "nome": "1.0.22",
-  "arquivo": "radio-amp-1.0.22.apk",
-  "sha256": "5d79632f5fb664474b6fb38db445fa778962d6e13ad10cab426c89d3e01a0dec",
-  "tamanho": 4984728,
+  "codigo": 24,
+  "nome": "1.0.24",
+  "arquivo": "radio-amp-1.0.24.apk",
+  "sha256": "4e0db127e779d9a7c94091e6149900a10c21beb2580aa33c724cb6cd4417342d",
+  "tamanho": 4988200,
   "novidades": [
-    "Abertura animada com a marca e ondas sonoras. Dura menos de 2 segundos, um toque pula e dá para desligar.",
-    "Aparência: 7 cores para o aplicativo e fundo preto, que gasta menos bateria em tela OLED.",
-    "Backup e restauração: salva rádios, favoritas, músicas tocadas e ajustes em um arquivo, no celular ou no Google Drive.",
-    "Equalizador também no menu Opções.",
-    "Sobre o Rádio Amp: versão, novidades e créditos."
+    "Fechar o app na tela de apps recentes, arrastando ou em \"Fechar tudo\", agora encerra o som e a notificação. Só continua se o celular estiver no Android Auto ou se a rádio estiver em uma TV.",
+    "Botão de transmitir no mini player.",
+    "Menu de transmissão novo: mostra onde está tocando, a rádio e a lista de aparelhos.",
+    "Nos três pontinhos de cada aparelho dá para escolher Automático, Google Cast ou Smart View."
   ]
 }
