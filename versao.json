@@ -1,12 +1,15 @@
 {
-  "codigo": 20,
-  "nome": "1.0.20",
-  "arquivo": "radio-amp-1.0.20.apk",
-  "sha256": "472c9279ace0d7584ee44a675c0e3ca27dfb2f7090b4d8e7f0994f62a2ab0a40",
-  "tamanho": 4974932,
+  "codigo": 21,
+  "nome": "1.0.21",
+  "arquivo": "radio-amp-1.0.21.apk",
+  "sha256": "0b10757771e60055d59710d83af5e8c81a39c8fb1bde372c0d91dd09b79c2c5c",
+  "tamanho": 4977428,
   "novidades": [
-    "Todos os menus com o visual do Opções: cabeçalho com ícone, explicação e botão de fechar.",
-    "Correção: a música compartilhada pelo Shazam não era lida. Agora o app entende a frase, o título com artista ou só o link, e busca nome, álbum e capa quando precisa.",
-    "A música encontrada aparece em um cartão, no player e em Músicas tocadas."
+    "Correção: depois de usar outro app de áudio, como o YouTube, o Rádio Amp podia mostrar \"tocando\" no carro sem sair som. Agora o play do carro abre o som de novo.",
+    "Correção: se você estava ouvindo a gravação (voltar 30 segundos ou sem sinal) e outro app tomava a vez, o play do carro era ignorado.",
+    "Correção: depois de uma ligação, o som volta sozinho em vez de voltar mudo, se ela durar menos de 10 minutos.",
+    "Se o som travar por alguns segundos, o app abre tudo de novo sozinho.",
+    "Parado, o app solta a saída de som do celular.",
+    "Novo \"Diário do som\", em Opções, \"Para você\" no Android Auto: mostra o que houve se faltar som."
   ]
 }
