@@ -1,11 +1,10 @@
 {
-  "codigo": 18,
-  "nome": "1.0.18",
-  "arquivo": "radio-amp-1.0.18.apk",
-  "sha256": "06cb599be96e192bb580f740178064771f00f0b87de31dace39b3fc8e983b513",
-  "tamanho": 4967268,
+  "codigo": 19,
+  "nome": "1.0.19",
+  "arquivo": "radio-amp-1.0.19.apk",
+  "sha256": "b4e218ecc18cf114594c93c0d0dcca9b901d377688c0c1e63254835d40348905",
+  "tamanho": 4968400,
   "novidades": [
-    "O app verifica se há versão nova toda vez que é aberto. Antes esperava até 6 horas entre uma verificação e outra.",
-    "Se você tocar em \"Depois\", o aviso volta no dia seguinte. A bolinha vermelha no menu fica até atualizar."
+    "Música achada no Shazam entra no Rádio Amp: no Shazam, toque em Compartilhar e escolha Rádio Amp. Ela aparece na tela e em Músicas tocadas."
   ]
 }

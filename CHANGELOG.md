@@ -1,5 +1,13 @@
 # Histórico de versões / Release history
 
+## 1.0.19
+
+- Música achada no Shazam entra no Rádio Amp: no Shazam, toque em Compartilhar e escolha Rádio Amp. Ela aparece na tela e em Músicas tocadas.
+
+**English**
+
+- Songs found with Shazam can be saved in Rádio Amp: in Shazam, tap Share and choose Rádio Amp. The song is shown on screen and added to the played songs list.
+
 ## 1.0.18
 
 - O app verifica se há versão nova toda vez que é aberto. Antes esperava até 6 horas entre uma verificação e outra.
