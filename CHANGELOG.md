@@ -1,5 +1,23 @@
 # Histórico de versões / Release history
 
+## 1.0.29
+
+- Tela inicial nova, mais compacta: abas Explorar, Minhas, Favoritas e Recentes.
+- Em Explorar, escolha entre Brasil, Internacional e Destaques, combinando com estilo, estado, país e idioma.
+- Rádios em lista ou em grade, com linhas menores.
+- Sino de avisos: versão nova, rádio que não abriu, problemas de som e permissões do despertador.
+- Busca por voz e por nome do país.
+- Mini player com rádio anterior e próxima.
+
+**English**
+
+- New, more compact home screen: Explore, Mine, Favorites and Recent tabs.
+- In Explore, choose Brazil, International or Highlights, combined with style, state, country and language.
+- Stations as a list or a grid, with smaller rows.
+- Notification bell: new version, station that did not open, sound problems and alarm clock permissions.
+- Search by voice and by country name.
+- Mini player with previous and next station.
+
 ## 1.0.28
 
 - Modo Serra: botões para aumentar ou diminuir o tempo guardado, de 10 minutos a 1 hora.

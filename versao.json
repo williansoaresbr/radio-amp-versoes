@@ -1,13 +1,15 @@
 {
-  "codigo": 28,
-  "nome": "1.0.28",
-  "arquivo": "radio-amp-1.0.28.apk",
-  "sha256": "9cfb7c41db40f874e51cea579a04dddb2b828ed5381e343ce1b3d5efdb9a17df",
-  "tamanho": 7090201,
+  "codigo": 29,
+  "nome": "1.0.29",
+  "arquivo": "radio-amp-1.0.29.apk",
+  "sha256": "b467c7f07fc271ea83ed956b7bea0342971b0379fd9f190041c579aa6994a08c",
+  "tamanho": 7102353,
   "novidades": [
-    "Modo Serra: botões para aumentar ou diminuir o tempo guardado, de 10 minutos a 1 hora.",
-    "Modo Serra: escolha quando gravar: sempre, só no carro (Android Auto), só carregando ou desligado.",
-    "Em \"só no carro\" e \"só carregando\", fora dessas horas o app guarda 5 minutos, para os botões de voltar continuarem funcionando.",
-    "Ao sair do carro ou do carregador, a gravação longa é mantida por mais 3 minutos."
+    "Tela inicial nova, mais compacta: abas Explorar, Minhas, Favoritas e Recentes.",
+    "Em Explorar, escolha entre Brasil, Internacional e Destaques, combinando com estilo, estado, país e idioma.",
+    "Rádios em lista ou em grade, com linhas menores.",
+    "Sino de avisos: versão nova, rádio que não abriu, problemas de som e permissões do despertador.",
+    "Busca por voz e por nome do país.",
+    "Mini player com rádio anterior e próxima."
   ]
 }
