@@ -1,12 +1,11 @@
 {
-  "codigo": 30,
-  "nome": "1.0.30",
-  "arquivo": "radio-amp-1.0.30.apk",
-  "sha256": "65b00f18be727c0dbb240a3485b94a979ddcccd303f68d48a990d3f51bce5fa1",
-  "tamanho": 7103037,
+  "codigo": 31,
+  "nome": "1.0.31",
+  "arquivo": "radio-amp-1.0.31.apk",
+  "sha256": "93d39dfb20352ac2346a6745ada326540da60d962056f23af1a3e7d6248dbbb6",
+  "tamanho": 7103233,
   "novidades": [
-    "Player com botões e textos menores: cabe inteiro na tela do celular, sem rolar.",
-    "Se uma rádio conecta mas vem sem som, o app reconecta sozinho e avisa no player e no sino.",
-    "Jovem Pan 100,9: quando ela estiver sem som, o aviso oferece a Jovem Pan Campinas."
+    "Rádio conectada mas sem som: o app só avisa e continua tentando a mesma rádio. Saiu a sugestão de ouvir a Jovem Pan Campinas.",
+    "Menu de opções bem menor: todas as opções aparecem de uma vez, sem rolar."
   ]
 }

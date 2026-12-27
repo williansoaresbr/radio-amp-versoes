@@ -1,5 +1,15 @@
 # Histórico de versões / Release history
 
+## 1.0.31
+
+- Rádio conectada mas sem som: o app só avisa e continua tentando a mesma rádio. Saiu a sugestão de ouvir a Jovem Pan Campinas.
+- Menu de opções bem menor: todas as opções aparecem de uma vez, sem rolar.
+
+**English**
+
+- Station connected but silent: the app only warns you and keeps trying the same station. The Jovem Pan Campinas suggestion was removed.
+- Much smaller options menu: every option shows at once, without scrolling.
+
 ## 1.0.30
 
 - Player com botões e textos menores: cabe inteiro na tela do celular, sem rolar.
