@@ -1,12 +1,14 @@
 {
-  "codigo": 32,
-  "nome": "1.0.32",
-  "arquivo": "radio-amp-1.0.32.apk",
-  "sha256": "fc107dfa0852d10d97eca8f655aca608213911e37aab499b5ccddbe08f4a0bce",
-  "tamanho": 7104725,
+  "codigo": 33,
+  "nome": "1.0.33",
+  "arquivo": "radio-amp-1.0.33.apk",
+  "sha256": "b57295eb8d3c0e5474c00a24cf8f254cfff8ba06a0aac49d787be6a32444b9c6",
+  "tamanho": 7111773,
   "novidades": [
-    "Timer, Equalizador, Transmitir e Informações menores com a tela fechada e um pouco maiores com ela aberta.",
-    "Equalizador: os estilos agora rolam por dentro do quadro, que fica inteiro.",
-    "Informações mostra a internet usada hoje e neste mês, separada em rede do celular e Wi-Fi."
+    "Aparência, Alarme e as demais janelas do aplicativo mais compactas com a tela fechada.",
+    "Adicionar rádio por link, Qual música, Já tocaram e Modo Serra também ficaram menores.",
+    "Com a tela aberta, o alarme usa duas colunas.",
+    "O menu de opções e o Sobre mostram o celular detectado e se a tela está aberta ou fechada.",
+    "Sobre o Rádio Amp mostra a versão mais recente em destaque e um botão para ver as anteriores; toque em uma versão para abrir o que mudou."
   ]
 }
