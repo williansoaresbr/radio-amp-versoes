@@ -1,14 +1,13 @@
 {
-  "codigo": 33,
-  "nome": "1.0.33",
-  "arquivo": "radio-amp-1.0.33.apk",
-  "sha256": "b57295eb8d3c0e5474c00a24cf8f254cfff8ba06a0aac49d787be6a32444b9c6",
-  "tamanho": 7111773,
+  "codigo": 34,
+  "nome": "1.0.34",
+  "arquivo": "radio-amp-1.0.34.apk",
+  "sha256": "6fabe73c71e1e7a6fc6b54a8b67577f8a2fadecb8d0c8a2e96fd3a1fff90fb4b",
+  "tamanho": 7113677,
   "novidades": [
-    "Aparência, Alarme e as demais janelas do aplicativo mais compactas com a tela fechada.",
-    "Adicionar rádio por link, Qual música, Já tocaram e Modo Serra também ficaram menores.",
-    "Com a tela aberta, o alarme usa duas colunas.",
-    "O menu de opções e o Sobre mostram o celular detectado e se a tela está aberta ou fechada.",
-    "Sobre o Rádio Amp mostra a versão mais recente em destaque e um botão para ver as anteriores; toque em uma versão para abrir o que mudou."
+    "Já tocaram bem menor: capa pequena, nome da música e a hora à direita, para caberem mais músicas na tela. Nas rádios com o quadro do myTuner, como a Mix, ele fica recolhido embaixo da lista.",
+    "Alarme com a hora bem grande no alto e as opções em um cartão embaixo, com Cancelar e Salvar sempre à vista.",
+    "Internet usada: corrigida a conta, que podia aparecer zerada ou menor que o real.",
+    "Cada alarme tem o seu volume máximo, de 10% a 100%. O volume do celular volta ao que era quando o alarme para."
   ]
 }
