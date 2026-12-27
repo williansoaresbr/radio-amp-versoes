@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.0.30
+
+- Player com botões e textos menores: cabe inteiro na tela do celular, sem rolar.
+- Se uma rádio conecta mas vem sem som, o app reconecta sozinho e avisa no player e no sino.
+- Jovem Pan 100,9: quando ela estiver sem som, o aviso oferece a Jovem Pan Campinas.
+
+**English**
+
+- Player with smaller buttons and text: it fits the phone screen without scrolling.
+- If a station connects but sends no sound, the app reconnects by itself and warns you in the player and the bell.
+- Jovem Pan 100.9: when it has no sound, the notice offers Jovem Pan Campinas.
+
 ## 1.0.29
 
 - Tela inicial nova, mais compacta: abas Explorar, Minhas, Favoritas e Recentes.

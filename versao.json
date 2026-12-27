@@ -1,15 +1,12 @@
 {
-  "codigo": 29,
-  "nome": "1.0.29",
-  "arquivo": "radio-amp-1.0.29.apk",
-  "sha256": "b467c7f07fc271ea83ed956b7bea0342971b0379fd9f190041c579aa6994a08c",
-  "tamanho": 7102353,
+  "codigo": 30,
+  "nome": "1.0.30",
+  "arquivo": "radio-amp-1.0.30.apk",
+  "sha256": "65b00f18be727c0dbb240a3485b94a979ddcccd303f68d48a990d3f51bce5fa1",
+  "tamanho": 7103037,
   "novidades": [
-    "Tela inicial nova, mais compacta: abas Explorar, Minhas, Favoritas e Recentes.",
-    "Em Explorar, escolha entre Brasil, Internacional e Destaques, combinando com estilo, estado, país e idioma.",
-    "Rádios em lista ou em grade, com linhas menores.",
-    "Sino de avisos: versão nova, rádio que não abriu, problemas de som e permissões do despertador.",
-    "Busca por voz e por nome do país.",
-    "Mini player com rádio anterior e próxima."
+    "Player com botões e textos menores: cabe inteiro na tela do celular, sem rolar.",
+    "Se uma rádio conecta mas vem sem som, o app reconecta sozinho e avisa no player e no sino.",
+    "Jovem Pan 100,9: quando ela estiver sem som, o aviso oferece a Jovem Pan Campinas."
   ]
 }
