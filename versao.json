@@ -1,11 +1,12 @@
 {
-  "codigo": 31,
-  "nome": "1.0.31",
-  "arquivo": "radio-amp-1.0.31.apk",
-  "sha256": "93d39dfb20352ac2346a6745ada326540da60d962056f23af1a3e7d6248dbbb6",
-  "tamanho": 7103233,
+  "codigo": 32,
+  "nome": "1.0.32",
+  "arquivo": "radio-amp-1.0.32.apk",
+  "sha256": "fc107dfa0852d10d97eca8f655aca608213911e37aab499b5ccddbe08f4a0bce",
+  "tamanho": 7104725,
   "novidades": [
-    "Rádio conectada mas sem som: o app só avisa e continua tentando a mesma rádio. Saiu a sugestão de ouvir a Jovem Pan Campinas.",
-    "Menu de opções bem menor: todas as opções aparecem de uma vez, sem rolar."
+    "Timer, Equalizador, Transmitir e Informações menores com a tela fechada e um pouco maiores com ela aberta.",
+    "Equalizador: os estilos agora rolam por dentro do quadro, que fica inteiro.",
+    "Informações mostra a internet usada hoje e neste mês, separada em rede do celular e Wi-Fi."
   ]
 }
