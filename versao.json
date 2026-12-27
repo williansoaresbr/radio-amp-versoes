@@ -1,13 +1,12 @@
 {
-  "codigo": 34,
-  "nome": "1.0.34",
-  "arquivo": "radio-amp-1.0.34.apk",
-  "sha256": "6fabe73c71e1e7a6fc6b54a8b67577f8a2fadecb8d0c8a2e96fd3a1fff90fb4b",
-  "tamanho": 7113677,
+  "codigo": 35,
+  "nome": "1.0.35",
+  "arquivo": "radio-amp-1.0.35.apk",
+  "sha256": "1cf794f05261ba3861967b7a88fcac9f98b0b49ede050851cd90e6add16d4d85",
+  "tamanho": 7115905,
   "novidades": [
-    "Já tocaram bem menor: capa pequena, nome da música e a hora à direita, para caberem mais músicas na tela. Nas rádios com o quadro do myTuner, como a Mix, ele fica recolhido embaixo da lista.",
-    "Alarme com a hora bem grande no alto e as opções em um cartão embaixo, com Cancelar e Salvar sempre à vista.",
-    "Internet usada: corrigida a conta, que podia aparecer zerada ou menor que o real.",
-    "Cada alarme tem o seu volume máximo, de 10% a 100%. O volume do celular volta ao que era quando o alarme para."
+    "Continuar ouvindo, no menu de opções: ao abrir o aplicativo, uma janela embaixo conta 5 segundos e volta a tocar a última rádio. Dá para tocar na hora ou cancelar.",
+    "Com a opção ligada, a última rádio também volta ao conectar no Android Auto, se nada estiver tocando. No carro não há janela: ela começa direto.",
+    "A opção vem desligada."
   ]
 }

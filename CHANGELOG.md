@@ -1,5 +1,17 @@
 # Histórico de versões / Release history
 
+## 1.0.35
+
+- Continuar ouvindo, no menu de opções: ao abrir o aplicativo, uma janela embaixo conta 5 segundos e volta a tocar a última rádio. Dá para tocar na hora ou cancelar.
+- Com a opção ligada, a última rádio também volta ao conectar no Android Auto, se nada estiver tocando. No carro não há janela: ela começa direto.
+- A opção vem desligada.
+
+**English**
+
+- Keep listening, in the options menu: when the app opens, a bottom sheet counts 5 seconds and resumes the last station. You can play right away or cancel.
+- With it on, the last station also resumes when Android Auto connects, if nothing else is playing. There is no window in the car: it starts directly.
+- It is off by default.
+
 ## 1.0.34
 
 - Já tocaram bem menor: capa pequena, nome da música e a hora à direita, para caberem mais músicas na tela. Nas rádios com o quadro do myTuner, como a Mix, ele fica recolhido embaixo da lista.
