@@ -1,5 +1,13 @@
 # Histórico de versões / Release history
 
+## 1.0.36
+
+- Janela de atualização: o botão "Depois" agora se chama "Fechar", como nas outras janelas.
+
+**English**
+
+- Update window: the "Later" button is now called "Close", as in the other windows.
+
 ## 1.0.35
 
 - Continuar ouvindo, no menu de opções: ao abrir o aplicativo, uma janela embaixo conta 5 segundos e volta a tocar a última rádio. Dá para tocar na hora ou cancelar.

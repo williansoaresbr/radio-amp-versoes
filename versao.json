@@ -1,12 +1,10 @@
 {
-  "codigo": 35,
-  "nome": "1.0.35",
-  "arquivo": "radio-amp-1.0.35.apk",
-  "sha256": "1cf794f05261ba3861967b7a88fcac9f98b0b49ede050851cd90e6add16d4d85",
-  "tamanho": 7115905,
+  "codigo": 36,
+  "nome": "1.0.36",
+  "arquivo": "radio-amp-1.0.36.apk",
+  "sha256": "4c2872de6817a07d33abb66aabf4e5c1894ed250c4d58d267fc8c9cfcd5830e0",
+  "tamanho": 7115921,
   "novidades": [
-    "Continuar ouvindo, no menu de opções: ao abrir o aplicativo, uma janela embaixo conta 5 segundos e volta a tocar a última rádio. Dá para tocar na hora ou cancelar.",
-    "Com a opção ligada, a última rádio também volta ao conectar no Android Auto, se nada estiver tocando. No carro não há janela: ela começa direto.",
-    "A opção vem desligada."
+    "Janela de atualização: o botão \"Depois\" agora se chama \"Fechar\", como nas outras janelas."
   ]
 }
